@@ -10,9 +10,6 @@
         <a href="mailto:suhanib825@gmail.com" target="blank">
           <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Email&color=D14836&logo=Gmail&logoColor=FFFFFF&label=" alt="Email" />
         </a>
-        <a href="https://suhani0810.github.io/" target="blank">
-          <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Portfolio&color=2ea44f&logo=GitHub-Pages&logoColor=FFFFFF&label=" alt="Portfolio"/>
-        </a>
       </p>
     </td>
     <td width="30%" align="right" valign="top">
